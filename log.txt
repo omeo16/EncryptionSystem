@@ -1,0 +1,70 @@
+
+*********** ENCRYPTION ***********
+Input: CYBER
+Output: ZYXWV
+
+Letter Frequency:
+C: 1
+Y: 1
+B: 1
+E: 1
+R: 1
+
+Substitution Mapping:
+C -> Z
+Y -> Y
+B -> X
+E -> W
+R -> V
+
+*********** ENCRYPTION ***********
+Input: CYBERSECURITY
+Output: ZYVXWUXZTWSRY
+
+Letter Frequency:
+C: 2
+Y: 2
+B: 1
+E: 2
+R: 2
+S: 1
+U: 1
+I: 1
+T: 1
+
+Substitution Mapping:
+C -> Z
+Y -> Y
+E -> X
+R -> W
+B -> V
+S -> U
+U -> T
+I -> S
+T -> R
+
+*********** DECRYPTION ***********
+Input: ZYVXWUXZTWSRY
+Output: CYBERSECURITY
+
+Letter Frequency:
+Z: 2
+Y: 2
+V: 1
+X: 2
+W: 2
+U: 1
+T: 1
+S: 1
+R: 1
+
+Substitution Mapping :
+C -> Z
+Y -> Y
+E -> X
+R -> W
+B -> V
+S -> U
+U -> T
+I -> S
+T -> R
